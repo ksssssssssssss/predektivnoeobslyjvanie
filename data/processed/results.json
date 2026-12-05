@@ -1,0 +1,252 @@
+{
+  "n_train": 7978,
+  "n_test": 1995,
+  "pos_train": 264,
+  "pos_test": 66,
+  "baseline_default_thr": {
+    "threshold": 0.5,
+    "recall": 0.18181818181818182,
+    "fpr": 0.002073613271124935,
+    "precision": 0.75,
+    "f1": 0.2926829268292683,
+    "roc_auc": 0.9195610851909453,
+    "pr_auc": 0.4954706757345723,
+    "tn": 1925,
+    "fp": 4,
+    "fn": 54,
+    "tp": 12
+  },
+  "baseline_tuned_thr": {
+    "threshold": 0.015926765401519983,
+    "recall": 0.9090909090909091,
+    "fpr": 0.3068947641264904,
+    "precision": 0.09202453987730061,
+    "f1": 0.1671309192200557,
+    "roc_auc": 0.9195610851909453,
+    "pr_auc": 0.4954706757345723,
+    "tn": 1337,
+    "fp": 592,
+    "fn": 6,
+    "tp": 60
+  },
+  "models": {
+    "LogReg": {
+      "threshold": 0.8175617604642536,
+      "recall": 0.8939393939393939,
+      "fpr": 0.017107309486780714,
+      "precision": 0.6413043478260869,
+      "f1": 0.7468354430379747,
+      "roc_auc": 0.994376109461646,
+      "pr_auc": 0.9289268420993353,
+      "tn": 1896,
+      "fp": 33,
+      "fn": 7,
+      "tp": 59,
+      "oof_recall": 0.8825757575757576,
+      "oof_fpr": 0.020482240082966036,
+      "cv_pr_auc": 0.8995938580151666,
+      "best_params": {
+        "m__C": 10
+      },
+      "oof_pr_auc": 0.8985462923178718,
+      "fit_s": 2.7
+    },
+    "RandomForest": {
+      "threshold": 0.3182695306461049,
+      "recall": 0.8939393939393939,
+      "fpr": 0.005702436495593572,
+      "precision": 0.8428571428571429,
+      "f1": 0.8676470588235294,
+      "roc_auc": 0.9874483560331149,
+      "pr_auc": 0.9360552268428465,
+      "tn": 1918,
+      "fp": 11,
+      "fn": 7,
+      "tp": 59,
+      "oof_recall": 0.8825757575757576,
+      "oof_fpr": 0.007518796992481203,
+      "cv_pr_auc": 0.9347527785074672,
+      "best_params": {
+        "n_estimators": 200,
+        "min_samples_leaf": 3,
+        "max_features": 0.5,
+        "max_depth": null
+      },
+      "oof_pr_auc": 0.933527670837742,
+      "fit_s": 57.6
+    },
+    "LightGBM": {
+      "threshold": 0.5486929763391835,
+      "recall": 0.9090909090909091,
+      "fpr": 0.009849663037843442,
+      "precision": 0.759493670886076,
+      "f1": 0.8275862068965517,
+      "roc_auc": 0.9936691958464898,
+      "pr_auc": 0.9399410533814235,
+      "tn": 1910,
+      "fp": 19,
+      "fn": 6,
+      "tp": 60,
+      "oof_recall": 0.8863636363636364,
+      "oof_fpr": 0.009852216748768473,
+      "cv_pr_auc": 0.9330985230642573,
+      "best_params": {
+        "subsample_freq": 1,
+        "subsample": 1.0,
+        "num_leaves": 15,
+        "n_estimators": 200,
+        "min_child_samples": 5,
+        "learning_rate": 0.02,
+        "colsample_bytree": 0.7
+      },
+      "oof_pr_auc": 0.9318767303081157,
+      "fit_s": 20.4
+    },
+    "SVM-RBF": {
+      "threshold": 0.035611264008498775,
+      "recall": 0.9242424242424242,
+      "fpr": 0.026438569206842923,
+      "precision": 0.5446428571428571,
+      "f1": 0.6853932584269663,
+      "roc_auc": 0.9464709301412257,
+      "pr_auc": 0.8350538887984322,
+      "tn": 1878,
+      "fp": 51,
+      "fn": 5,
+      "tp": 61,
+      "oof_recall": 0.8825757575757576,
+      "oof_fpr": 0.026056520611874513,
+      "cv_pr_auc": 0.7327797030507002,
+      "best_params": {
+        "m__gamma": 0.2,
+        "m__C": 20
+      },
+      "oof_pr_auc": 0.7252079683916617,
+      "fit_s": 21.3
+    },
+    "MLP": {
+      "threshold": 0.11415657207603817,
+      "recall": 0.9090909090909091,
+      "fpr": 0.01607050285121825,
+      "precision": 0.6593406593406593,
+      "f1": 0.7643312101910829,
+      "roc_auc": 0.9929779914227814,
+      "pr_auc": 0.9385766069837413,
+      "tn": 1898,
+      "fp": 31,
+      "fn": 6,
+      "tp": 60,
+      "oof_recall": 0.8825757575757576,
+      "oof_fpr": 0.025408348457350273,
+      "cv_pr_auc": 0.8949348195985355,
+      "best_params": {
+        "m__learning_rate_init": 0.005,
+        "m__hidden_layer_sizes": [
+          64,
+          64
+        ],
+        "m__alpha": 0.001
+      },
+      "oof_pr_auc": 0.8925277496112686,
+      "fit_s": 9.9
+    }
+  },
+  "best_model": "RandomForest",
+  "recall_by_failure_type": [
+    {
+      "failure_type": "Heat Dissipation Failure",
+      "n": 25,
+      "detected": 25,
+      "recall": 1.0
+    },
+    {
+      "failure_type": "Overstrain Failure",
+      "n": 18,
+      "detected": 18,
+      "recall": 1.0
+    },
+    {
+      "failure_type": "Power Failure",
+      "n": 16,
+      "detected": 16,
+      "recall": 1.0
+    },
+    {
+      "failure_type": "Tool Wear Failure",
+      "n": 7,
+      "detected": 0,
+      "recall": 0.0
+    }
+  ],
+  "fn_examples": [
+    {
+      "udi": 4817,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.106
+    },
+    {
+      "udi": 1997,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.0
+    },
+    {
+      "udi": 3530,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.043
+    },
+    {
+      "udi": 2672,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.127
+    },
+    {
+      "udi": 2245,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.037
+    },
+    {
+      "udi": 7511,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.027
+    },
+    {
+      "udi": 4647,
+      "failure_type": "Tool Wear Failure",
+      "p": 0.249
+    }
+  ],
+  "hypotheses": {
+    "H1_features": {
+      "pr_auc_raw": 0.730835550529223,
+      "pr_auc_eng": 0.9317339314723878,
+      "p": 7.939579483860116e-10
+    },
+    "H2_boosting_vs_logreg": {
+      "pr_auc_lgbm": 0.9317339314723878,
+      "pr_auc_logreg": 0.903026355078103,
+      "p": 0.0004265434928786098
+    },
+    "H3_class_weight": {
+      "fpr_weighted": 0.009852216748768473,
+      "fpr_unweighted": 0.008426238008815142
+    }
+  },
+  "latency_ms": {
+    "p50": 8.868430999996235,
+    "p95": 10.819049499957604
+  },
+  "feature_importance": {
+    "type_ord": 0.002599303032835923,
+    "air_temp_k": 0.014304210220938265,
+    "process_temp_k": 0.009122476942888645,
+    "rot_speed_rpm": 0.1865476608831778,
+    "torque_nm": 0.133881106013318,
+    "tool_wear_min": 0.13430761988589177,
+    "temp_diff_k": 0.031187831805810005,
+    "power_w": 0.11831263388352627,
+    "wear_torque": 0.08795844142612483,
+    "low_diff_low_rpm": 0.09628458763953374,
+    "power_out_of_range": 0.12804948486174925,
+    "high_wear": 0.05744464340420546
+  }
+}
